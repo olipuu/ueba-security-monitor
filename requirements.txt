@@ -1,0 +1,7 @@
+altair==6.4.0
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==2.3.3
+scikit-learn==1.8.0
+scipy==1.18.1
+streamlit==1.55.0

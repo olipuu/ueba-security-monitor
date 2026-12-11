@@ -1,0 +1,45 @@
+<style>
+:root {
+  --surface: #181f2d;
+  --line: #334258;
+  --bright: #edf2fb;
+  --muted: #a7b5ca;
+  --teal: #4bd9bf;
+  --amber: #ffba78;
+}
+.stApp { font-feature-settings: "tnum"; }
+header[data-testid="stHeader"] { background: #101520; }
+section[data-testid="stSidebar"] { border-right: 1px solid #273449; }
+[data-testid="stMainBlockContainer"] { max-width: 1540px; padding-top: 2.8rem; padding-bottom: 3rem; }
+.stApp h1, .stApp h2, .stApp h3 { font-family: "Segoe UI", system-ui, sans-serif; letter-spacing: -.025em; }
+.stApp h1 { margin-bottom: .12em; font-weight: 720; }
+.stApp h3 { font-size: 1.19rem; margin-bottom: -.2rem; }
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p { color: var(--muted) !important; line-height: 1.45; }
+[data-testid="stSidebar"] [role="radiogroup"] label { min-height: 36px; }
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) { color: var(--teal); }
+[data-testid="stVerticalBlockBorderWrapper"], [data-testid="stVerticalBlock"][style*="border"] { border-radius: 12px; }
+.ueba-brand { display: flex; align-items: center; gap: .75rem; margin: .25rem 0 1.5rem; }
+.ueba-mark { display: grid; place-items: center; width: 42px; height: 42px; flex: 0 0 42px; border-radius: 12px; background: #15362f; color: var(--teal); font-weight: 800; font-family: Consolas, monospace; }
+.ueba-brand strong { display: block; font-size: 1.04rem; letter-spacing: -.01em; }
+.ueba-brand small { color: var(--muted); font-size: .73rem; }
+.ueba-strip { display: flex; gap: .55rem 1rem; flex-wrap: wrap; align-items: center; color: var(--muted); font-size: .83rem; margin: .12rem 0 .45rem; }
+.ueba-strip b { font-weight: 650; color: var(--teal); }
+.ueba-metrics { display: grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); gap: .7rem; margin: .15rem 0 .7rem; }
+.ueba-metric { background: var(--surface); border: 1px solid var(--line); border-radius: 11px; padding: .8rem 1rem .88rem; position: relative; min-width: 0; }
+.ueba-metric .value { display: block; font-family: Consolas, "Segoe UI", monospace; font-size: clamp(1.38rem, 3vw, 2rem); color: var(--bright); font-weight: 700; margin-top: .18rem; white-space: nowrap; }
+.ueba-metric .label { display: block; min-height: 2.56em; line-height: 1.28; font-size: .79rem; color: var(--muted); overflow-wrap: anywhere; }
+.ueba-metric.alert { border-color: #77543b; }
+.ueba-metric.alert .value { color: var(--amber); }
+.ueba-metric.accent .value { color: var(--teal); }
+.st-key-auth_panel { max-width: 510px; margin: 3vh auto 0; }
+[data-testid="stMainBlockContainer"] :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+@media (max-width: 800px) {
+  [data-testid="stMainBlockContainer"] { padding-left: 1rem; padding-right: 1rem; }
+  [data-testid="stMainBlockContainer"] [data-testid="stHorizontalBlock"] { flex-wrap: wrap; }
+  [data-testid="stMainBlockContainer"] [data-testid="stColumn"] { flex: 1 1 100% !important; min-width: 0 !important; max-width: 100%; }
+  [data-testid="stAltairChart"] { min-width: 0; max-width: 100%; overflow-x: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}
+</style>

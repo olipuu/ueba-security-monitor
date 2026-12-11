@@ -1,0 +1,30 @@
+# Локальная среда и временные файлы
+/.venv/
+/.runtime/
+/.agents/
+/.codex/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.log
+*.pid
+~$*
+Thumbs.db
+.DS_Store
+
+# Учётные записи, сеансы, настройки и локальные секреты
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+*.sqlite*
+*.db
+*.db-*
+# Исторический снимок, содержащий только синтетические наблюдения.
+!/data/events.sqlite
+
+# Локальные копии и архивы предыдущих версий
+*.zip
